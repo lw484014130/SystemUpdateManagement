@@ -1,7 +1,6 @@
 # Build output
 target/
 dist/
-_docs/
 .claude/
 
 # IDE
