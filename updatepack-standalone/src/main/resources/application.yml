@@ -1,0 +1,17 @@
+server:
+  port: 8555
+
+spring:
+  datasource:
+    url: jdbc:dm://221.224.164.146:35236/HKXDT_JCSL
+    username: HKXDT_JCSL
+    password: Epoint@12345
+    driver-class-name: dm.jdbc.driver.DmDriver
+
+mybatis-plus:
+  mapper-locations: classpath*:/mapper/**/*.xml
+  configuration:
+    map-underscore-to-camel-case: true
+  global-config:
+    db-config:
+      column-underline: true

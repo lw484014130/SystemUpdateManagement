@@ -1,0 +1,148 @@
+@import url('https://fonts.googleapis.com/css2?family=Bangers&display=swap');
+
+body.theme-comic {
+  --font-title: 'Bangers', 'STHeiti', cursive;
+  --title-spacing: 2px;
+  --bg-body: #f5f0e8;
+  --bg-card: #ffffff;
+  --bg-card-hover: rgba(220, 40, 40, 0.04);
+  --bg-input: #fffdf8;
+  --bg-inset: rgba(0, 0, 0, 0.04);
+  --bg-overlay: rgba(0, 0, 0, 0.03);
+  --bg-faint: rgba(220, 40, 40, 0.03);
+  --bg-faint2: rgba(40, 80, 200, 0.04);
+  --bg-faint3: rgba(220, 40, 40, 0.06);
+  --border: rgba(0, 0, 0, 0.15);
+  --border-light: rgba(0, 0, 0, 0.08);
+  --border-input: rgba(0, 0, 0, 0.2);
+  --text-primary: #1a1a1a;
+  --text-secondary: #3a3a3a;
+  --text-muted: #8a8a8a;
+  --text-dim: #c0c0c0;
+  --text-heading: #000000;
+  --accent: #dc2828;
+  --accent-rgb: 220, 40, 40;
+  --accent2: #2850c8;
+  --accent2-rgb: 40, 80, 200;
+  --accent3: #f0b420;
+  --header-bg: linear-gradient(135deg, #dc2828 0%, #c42020 40%, #2850c8 100%);
+  --header-glow: rgba(255, 255, 255, 0.05);
+  --header-line: linear-gradient(90deg, #dc2828, #2850c8, #f0b420, #dc2828);
+  --header-text: #ffffff;
+  --header-sub: rgba(255, 255, 255, 0.8);
+  --header-border: rgba(255, 255, 255, 0.1);
+  --tag-bg: rgba(220, 40, 40, 0.08);
+  --tag-border: rgba(220, 40, 40, 0.2);
+  --focus-glow: var(--accent);
+  --focus-ring: rgba(220, 40, 40, 0.15);
+  --swal-bg: #ffffff;
+  --swal-border: rgba(0, 0, 0, 0.15);
+  --swal-shadow: 6px 6px 0 rgba(0, 0, 0, 0.15);
+  --scrollbar: rgba(0, 0, 0, 0.12);
+  --scrollbar-hover: rgba(0, 0, 0, 0.22);
+  --tooltip-bg: #ffffff;
+  --input-bg: #fffdf8;
+}
+
+/* 漫画风专属增强 */
+body.theme-comic .pkg-card {
+  border: 3px solid #1a1a1a;
+  box-shadow: 5px 5px 0 #1a1a1a;
+  transition: transform 0.1s, box-shadow 0.1s;
+}
+body.theme-comic .pkg-card:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 7px 7px 0 #1a1a1a;
+}
+body.theme-comic .btn-primary {
+  background: #dc2828;
+  border: 2px solid #1a1a1a;
+  box-shadow: 4px 4px 0 #1a1a1a;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+body.theme-comic .btn-primary:hover {
+  background: #c42020;
+  transform: translate(-1px, -1px);
+  box-shadow: 5px 5px 0 #1a1a1a;
+}
+body.theme-comic .btn-primary:active {
+  transform: translate(2px, 2px);
+  box-shadow: 2px 2px 0 #1a1a1a;
+}
+body.theme-comic .btn-outline {
+  border: 2px solid #1a1a1a;
+  box-shadow: 3px 3px 0 #1a1a1a;
+  font-weight: 600;
+}
+body.theme-comic .btn-outline:hover {
+  transform: translate(-1px, -1px);
+  box-shadow: 4px 4px 0 #1a1a1a;
+}
+body.theme-comic .btn-info,
+body.theme-comic .btn-danger,
+body.theme-comic .btn-push,
+body.theme-comic .btn-retry,
+body.theme-comic .btn-success {
+  border: 2px solid #1a1a1a;
+  box-shadow: 3px 3px 0 #1a1a1a;
+  font-weight: 600;
+}
+body.theme-comic .btn-info:hover,
+body.theme-comic .btn-danger:hover,
+body.theme-comic .btn-push:hover,
+body.theme-comic .btn-retry:hover,
+body.theme-comic .btn-success:hover {
+  transform: translate(-1px, -1px);
+  box-shadow: 4px 4px 0 #1a1a1a;
+}
+body.theme-comic .btn-header-outline {
+  border: 2px solid #fff;
+  box-shadow: 3px 3px 0 rgba(0, 0, 0, 0.3);
+  font-weight: 700;
+}
+body.theme-comic .page-btn {
+  border: 2px solid #1a1a1a;
+  box-shadow: 2px 2px 0 #1a1a1a;
+  font-weight: 700;
+}
+body.theme-comic .page-btn.active {
+  background: #dc2828;
+  color: #fff;
+  box-shadow: 2px 2px 0 #1a1a1a;
+}
+body.theme-comic .page-btn:hover:not(:disabled) {
+  transform: translate(-1px, -1px);
+  box-shadow: 3px 3px 0 #1a1a1a;
+}
+body.theme-comic .tab-item {
+  font-weight: 600;
+}
+body.theme-comic .tab-item.active {
+  border-bottom: 3px solid #dc2828;
+  color: #dc2828;
+}
+body.theme-comic .status-badge {
+  border: 2px solid;
+  font-weight: 700;
+}
+body.theme-comic .tag {
+  border: 2px solid;
+  font-weight: 600;
+}
+body.theme-comic .modal-panel {
+  border: 3px solid #1a1a1a;
+  box-shadow: 8px 8px 0 #1a1a1a;
+}
+body.theme-comic .form-group input[type="text"],
+body.theme-comic .form-group textarea {
+  border: 2px solid #1a1a1a;
+  font-weight: 500;
+}
+body.theme-comic .form-group input[type="text"]:focus,
+body.theme-comic .form-group textarea:focus {
+  box-shadow: 3px 3px 0 #dc2828;
+}
+body.theme-comic .tree-node-header {
+  border-bottom: 1px dashed rgba(0, 0, 0, 0.1);
+}
