@@ -18,6 +18,9 @@ public class FileCollectorChain {
     }
 
     public int dispatch(File mavenPath, File moduleOutput, String relativePath, StringBuilder log) throws Exception {
+        if (new File(mavenPath, relativePath).isDirectory()) {
+            return 0;
+        }
         for (FileCollector collector : collectors) {
             if (collector.supports(relativePath)) {
                 return collector.collect(mavenPath, moduleOutput, relativePath, log);

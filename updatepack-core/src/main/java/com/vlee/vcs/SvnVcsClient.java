@@ -47,7 +47,7 @@ public class SvnVcsClient implements VcsClient {
             char status = line.charAt(0);
             if (status == 'M' || status == 'A' || status == 'R' || status == 'D') {
                 String file = line.substring(1).trim();
-                if (file.isEmpty() || status == 'D') continue;
+                if (file.isEmpty() || status == 'D' || new File(repoDir, file).isDirectory()) continue;
                 fileMap.put(file, new ChangedFile(file, "committed", commitTime));
             }
         }
